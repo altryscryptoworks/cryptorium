@@ -8,11 +8,11 @@ These Terms of Use ("Terms") govern your use of the Cryptorium mobile applicatio
 
 You may use the App only in compliance with applicable law and these Terms. You must not misuse the App; interfere with its operation or security; attempt to gain unauthorized access; reverse engineer it except where law permits; or use it for unlawful, fraudulent, or harmful activity.
 
-## 2. App information and no financial advice
+## 2. Puzzles and premium content
 
-Any content, calculations, educational material, market information, or other information available through the App is provided for general informational purposes only. It is not investment, financial, legal, tax, or other professional advice, and is not a recommendation to buy, sell, hold, or transact in any asset. You are solely responsible for decisions you make based on the App and should obtain independent professional advice where appropriate.
+The App provides cipher puzzles, hints, and tools for entertainment and educational use. Its tools are not guaranteed to secure sensitive information or protect communications. Do not rely on them to safeguard confidential information.
 
-We do not guarantee that information in the App is complete, accurate, current, uninterrupted, or suitable for your purpose. Digital assets and financial markets can be volatile, and you may lose money.
+Some puzzle packs require a premium purchase. The price and purchase conditions are shown before purchase. Purchases made through Google Play are subject to Google Play's payment and refund terms and applicable consumer rights.
 
 ## 3. Third-party services
 
